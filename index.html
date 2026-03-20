@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Chef Edward's — Trabzon'un en şık Amerikan restoranı. Premium lezzetler, canlı müzik ve unutulmaz bir atmosfer.">
+  <meta name="keywords" content="Chef Edwards, Trabzon restoran, Amerikan restoran, fine dining, burger, steak, Trabzon cafe">
+  <meta name="author" content="Chef Edward's">
+  <meta property="og:title" content="Chef Edward's — Trabzon's Most Stylish American Restaurant">
+  <meta property="og:description" content="Experience taste, atmosphere, and unforgettable moments at Trabzon's premier American dining destination.">
+  <meta property="og:type" content="restaurant">
+  <title>Chef Edward's | Trabzon's Premier American Restaurant</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍔</text></svg>">
+</head>
+<body>
+
+  <!-- ===== PAGE LOADER ===== -->
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-content">
+      <div class="loader-brand">
+        <img src="images/logo.png" alt="Chef Edward's Logo" style="height:60px;width:auto;border-radius:50%;margin:0 auto 16px;display:block;">
+        CHEF <span>EDWARD'S</span>
+      </div>
+      <div class="loader-bar"><div class="loader-progress"></div></div>
+    </div>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="navbar-brand">
+        <img src="images/logo.png" alt="Chef Edward's Logo">
+        <div class="brand-text">CHEF <span>EDWARD'S</span></div>
+      </a>
+      
+      <ul class="navbar-nav" id="navMenu">
+        <li><a href="#experience" data-tr="Deneyim" data-en="Experience">Deneyim</a></li>
+        <li><a href="https://app.webdemenu.com/categories" target="_blank" data-tr="Menü" data-en="Menu">Menü</a></li>
+        <li><a href="#gallery" data-tr="Galeri" data-en="Gallery">Galeri</a></li>
+        <li><a href="#location" data-tr="Konum" data-en="Location">Konum</a></li>
+        <li><a href="https://wa.me/904628884848" target="_blank" data-tr="Rezervasyon" data-en="Reservation">Rezervasyon</a></li>
+        <li>
+          <div class="lang-switch">
+            <button data-lang="tr" class="active">TR</button>
+            <button data-lang="en">EN</button>
+          </div>
+        </li>
+      </ul>
+
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== 1. HERO SECTION ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    
+    <div class="hero-content">
+      <div class="hero-badge" data-tr="★ Trabzon'un Favorisi" data-en="★ Trabzon's Favorite">★ Trabzon'un Favorisi</div>
+      
+      <h1 class="hero-title">
+        <span data-tr="Trabzon'un En Şık" data-en="Trabzon's Most Stylish">Trabzon'un En Şık</span><br>
+        <span class="gold" data-tr="Amerikan Restoran Deneyimi" data-en="American Dining Experience">Amerikan Restoran Deneyimi</span>
+      </h1>
+      
+      <p class="hero-subtitle" data-tr="Lezzet, atmosfer ve deneyimi bir arada yaşayın." data-en="Experience taste, atmosphere, and unforgettable moments.">Lezzet, atmosfer ve deneyimi bir arada yaşayın.</p>
+      
+      <div class="hero-buttons">
+        <a href="https://app.webdemenu.com/categories" target="_blank" class="btn btn-primary" data-tr="Menüye Git" data-en="View Menu">Menüye Git</a>
+        <a href="https://wa.me/904628884848" target="_blank" class="btn btn-outline" data-tr="Rezervasyon Yap" data-en="Book a Table">Rezervasyon Yap</a>
+        <a href="https://www.google.com/maps/dir//Fatih,+Devlet+Sahil+Yolu+Cd.+No:339,+Trabzon" target="_blank" class="btn btn-outline" data-tr="Yol Tarifi" data-en="Get Directions">Yol Tarifi</a>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="mouse"></div>
+      <span data-tr="Aşağı Kaydır" data-en="Scroll Down">Aşağı Kaydır</span>
+    </div>
+  </section>
+
+  <!-- ===== 2. TRUST SECTION ===== -->
+  <section class="trust" id="trust">
+    <div class="container">
+      <div class="trust-grid stagger-container">
+        <div class="trust-item stagger-item reveal">
+          <span class="trust-icon">🍖</span>
+          <h3 data-tr="Büyük Porsiyonlar" data-en="Generous Portions">Büyük Porsiyonlar</h3>
+          <p data-tr="Doyurucu ve göz dolduran sunumlar" data-en="Filling and eye-catching presentations">Doyurucu ve göz dolduran sunumlar</p>
+        </div>
+        <div class="trust-item stagger-item reveal">
+          <span class="trust-icon">✨</span>
+          <h3 data-tr="Şık Atmosfer" data-en="Stylish Atmosphere">Şık Atmosfer</h3>
+          <p data-tr="Instagramlık modern bir mekan" data-en="An Instagrammable modern venue">Instagramlık modern bir mekan</p>
+        </div>
+        <div class="trust-item stagger-item reveal">
+          <span class="trust-icon">🎵</span>
+          <h3 data-tr="Canlı Müzik" data-en="Live Music">Canlı Müzik</h3>
+          <p data-tr="Hafta sonları canlı performanslar" data-en="Live performances on weekends">Hafta sonları canlı performanslar</p>
+        </div>
+        <div class="trust-item stagger-item reveal">
+          <span class="trust-icon">💎</span>
+          <h3 data-tr="Kaliteli Hizmet" data-en="Quality Service">Kaliteli Hizmet</h3>
+          <p data-tr="Profesyonel ve samimi ekip" data-en="Professional and friendly team">Profesyonel ve samimi ekip</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 3. EXPERIENCE SECTION ===== -->
+  <section class="experience" id="experience">
+    <div class="container">
+      <div class="experience-wrapper">
+        <div class="experience-image reveal-left">
+          <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80" alt="Chef Edward's Restaurant Interior">
+        </div>
+        <div class="experience-content reveal-right">
+          <h2 class="section-title" data-tr="Sadece Yemek Değil, Bir Deneyim" data-en="More Than Food, It's an Experience">Sadece Yemek Değil,<br>Bir <span class="gold-text">Deneyim</span></h2>
+          
+          <p data-tr="Chef Edward's, Trabzon'un kalbinde premium Amerikan mutfağını şık bir atmosferle birleştiren benzersiz bir mekan. Kapıdan adım attığınız anda sizi saran loş ışıklar, özenle seçilmiş müzikler ve lezzetin dansı başlıyor." data-en="Chef Edward's is a unique venue in the heart of Trabzon that combines premium American cuisine with a stylish atmosphere. From the moment you step through the door, you're embraced by ambient lighting, carefully curated music, and a dance of flavors.">Chef Edward's, Trabzon'un kalbinde premium Amerikan mutfağını şık bir atmosferle birleştiren benzersiz bir mekan. Kapıdan adım attığınız anda sizi saran loş ışıklar, özenle seçilmiş müzikler ve lezzetin dansı başlıyor.</p>
+          
+          <p data-tr="Büyük porsiyonlar, yaratıcı sunumlar ve her detayı düşünülmüş bir ortam. İster özel bir akşam yemeği, ister arkadaşlarınızla keyifli bir gece olsun — Chef Edward's her anınızı unutulmaz kılar." data-en="Generous portions, creative presentations, and an atmosphere crafted down to every detail. Whether it's a special dinner or a fun night out with friends — Chef Edward's makes every moment unforgettable.">Büyük porsiyonlar, yaratıcı sunumlar ve her detayı düşünülmüş bir ortam. İster özel bir akşam yemeği, ister arkadaşlarınızla keyifli bir gece olsun — Chef Edward's her anınızı unutulmaz kılar.</p>
+          
+          <div class="experience-stats">
+            <div class="stat-item">
+              <h4 data-count="1400">0+</h4>
+              <span data-tr="Mutlu Misafir" data-en="Happy Guests">Mutlu Misafir</span>
+            </div>
+            <div class="stat-item">
+              <h4>4.2 <small>/ 5</small></h4>
+              <span data-tr="Google Puan" data-en="Google Rating">Google Puan</span>
+            </div>
+            <div class="stat-item">
+              <h4>50+</h4>
+              <span data-tr="Menü Çeşidi" data-en="Menu Items">Menü Çeşidi</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 4. MENU CTA SECTION ===== -->
+  <section class="menu-cta" id="menu-cta">
+    <div class="container">
+      <div class="reveal">
+        <h2 class="section-title" data-tr="Menüyü Keşfet" data-en="Explore Our Menu">Menüyü <span class="gold-text">Keşfet</span></h2>
+        <p data-tr="Kapsamlı menümüzü görmek için aşağıdaki butona tıklayın. Burgerlerden steaklere, tatlılardan özel içeceklere kadar geniş bir seçenek sizi bekliyor." data-en="Click the button below to explore our full menu. From burgers to steaks, desserts to specialty drinks — a wide selection awaits you.">Kapsamlı menümüzü görmek için aşağıdaki butona tıklayın. Burgerlerden steaklere, tatlılardan özel içeceklere kadar geniş bir seçenek sizi bekliyor.</p>
+        <div class="menu-btn-wrapper">
+          <div class="menu-btn-glow"></div>
+          <a href="https://app.webdemenu.com/categories" target="_blank" class="btn btn-primary btn-large" data-tr="🍽️ Menüyü Aç" data-en="🍽️ Open Menu">🍽️ Menüyü Aç</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 5. TESTIMONIALS (MARQUEE) ===== -->
+  <section class="testimonials" id="reviews">
+    <div class="testimonials-header reveal">
+      <h2 class="section-title" data-tr="Misafirlerimiz Ne Diyor?" data-en="What Our Guests Say?">Misafirlerimiz Ne <span class="gold-text" data-tr="Diyor?" data-en="Say?">Diyor?</span></h2>
+      <p class="section-subtitle" data-tr="Google üzerinden 1400+ gerçek değerlendirme · 4.2 / 5 puan" data-en="1400+ real reviews on Google · 4.2 / 5 rating">Google üzerinden 1400+ gerçek değerlendirme · 4.2 / 5 puan</p>
+    </div>
+
+    <div class="marquee-wrapper">
+      <div class="marquee-track">
+        <!-- Set 1 -->
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text" data-tr="Atmosfer 10/10, lezzet 10/10. Trabzon'da böyle bir mekan bulmak harika. Kesinlikle tekrar geleceğiz!" data-en="Atmosphere 10/10, taste 10/10. Finding a place like this in Trabzon is amazing. We will definitely come again!">Atmosfer 10/10, lezzet 10/10. Trabzon'da böyle bir mekan bulmak harika. Kesinlikle tekrar geleceğiz!</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">MY</div>
+            <div class="testimonial-info">
+              <span class="testimonial-name">Mehmet Y.</span>
+              <span class="testimonial-role" data-tr="Google Yorumcu" data-en="Google Reviewer">Google Yorumcu</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text" data-tr="Trabzon'da en kaliteli mekanlardan biri. Porsiyonlar devasa, servis çok iyi. Canlı müzik geceleri mükemmel." data-en="One of the best places in Trabzon. Portions are huge, service is excellent. Live music nights are amazing.">Trabzon'da en kaliteli mekanlardan biri. Porsiyonlar devasa, servis çok iyi. Canlı müzik geceleri mükemmel.</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">AK</div>
+            <div class="testimonial-info">
+              <span class="testimonial-name">Ayşe K.</span>
+              <span class="testimonial-role" data-tr="Google Yorumcu" data-en="Google Reviewer">Google Yorumcu</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text" data-tr="Amazing atmosphere and delicious food. Best American restaurant in the Black Sea region. Highly recommended!" data-en="Amazing atmosphere and delicious food. Best American restaurant in the Black Sea region. Highly recommended!">Amazing atmosphere and delicious food. Best American restaurant in the Black Sea region. Highly recommended!</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">JR</div>
+            <div class="testimonial-info">
+              <span class="testimonial-name">James R.</span>
+              <span class="testimonial-role" data-tr="Google Yorumcu" data-en="Google Reviewer">Google Yorumcu</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text" data-tr="Burgerler inanılmaz, özellikle Chef's Special denemelisiniz. Mekan Instagramlık, her köşesi ayrı fotoğraflık." data-en="The burgers are incredible, especially try the Chef's Special. The venue is Instagrammable, every corner is photo-worthy.">Burgerler inanılmaz, özellikle Chef's Special denemelisiniz. Mekan Instagramlık, her köşesi ayrı fotoğraflık.</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">ZD</div>
+            <div class="testimonial-info">
+              <span class="testimonial-name">Zeynep D.</span>
+              <span class="testimonial-role" data-tr="Google Yorumcu" data-en="Google Reviewer">Google Yorumcu</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★☆</div>
+          <p class="testimonial-text" data-tr="Ailece gittik, çocuklar da çok sevdi. Menü çeşitliliği harika, özellikle tatlılar muhteşem. Tekrar geleceğiz!" data-en="We went as a family, kids loved it too. Great menu variety, especially the desserts are amazing. Will come again!">Ailece gittik, çocuklar da çok sevdi. Menü çeşitliliği harika, özellikle tatlılar muhteşem. Tekrar geleceğiz!</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">EA</div>
+            <div class="testimonial-info">
+              <span class="testimonial-name">Emre A.</span>
+              <span class="testimonial-role" data-tr="Google Yorumcu" data-en="Google Reviewer">Google Yorumcu</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text" data-tr="Doğum günümü burada kutladık, ekip çok ilgiliydi. Sürpriz pasta bile hazırlamışlar. Harika bir deneyimdi!" data-en="We celebrated my birthday here, the team was very attentive. They even prepared a surprise cake. An amazing experience!">Doğum günümü burada kutladık, ekip çok ilgiliydi. Sürpriz pasta bile hazırlamışlar. Harika bir deneyimdi!</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">SÇ</div>
+            <div class="testimonial-info">
+              <span class="testimonial-name">Selin Ç.</span>
+              <span class="testimonial-role" data-tr="Google Yorumcu" data-en="Google Reviewer">Google Yorumcu</span>
+            </div>
+          </div>
+        </div>
+        <!-- Set 2 (duplicate for seamless loop) -->
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text" data-tr="Atmosfer 10/10, lezzet 10/10. Trabzon'da böyle bir mekan bulmak harika. Kesinlikle tekrar geleceğiz!" data-en="Atmosphere 10/10, taste 10/10. Finding a place like this in Trabzon is amazing. We will definitely come again!">Atmosfer 10/10, lezzet 10/10. Trabzon'da böyle bir mekan bulmak harika. Kesinlikle tekrar geleceğiz!</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">MY</div>
+            <div class="testimonial-info">
+              <span class="testimonial-name">Mehmet Y.</span>
+              <span class="testimonial-role" data-tr="Google Yorumcu" data-en="Google Reviewer">Google Yorumcu</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text" data-tr="Trabzon'da en kaliteli mekanlardan biri. Porsiyonlar devasa, servis çok iyi. Canlı müzik geceleri mükemmel." data-en="One of the best places in Trabzon. Portions are huge, service is excellent. Live music nights are amazing.">Trabzon'da en kaliteli mekanlardan biri. Porsiyonlar devasa, servis çok iyi. Canlı müzik geceleri mükemmel.</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">AK</div>
+            <div class="testimonial-info">
+              <span class="testimonial-name">Ayşe K.</span>
+              <span class="testimonial-role" data-tr="Google Yorumcu" data-en="Google Reviewer">Google Yorumcu</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text" data-tr="Amazing atmosphere and delicious food. Best American restaurant in the Black Sea region. Highly recommended!" data-en="Amazing atmosphere and delicious food. Best American restaurant in the Black Sea region. Highly recommended!">Amazing atmosphere and delicious food. Best American restaurant in the Black Sea region. Highly recommended!</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">JR</div>
+            <div class="testimonial-info">
+              <span class="testimonial-name">James R.</span>
+              <span class="testimonial-role" data-tr="Google Yorumcu" data-en="Google Reviewer">Google Yorumcu</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text" data-tr="Burgerler inanılmaz, özellikle Chef's Special denemelisiniz. Mekan Instagramlık, her köşesi ayrı fotoğraflık." data-en="The burgers are incredible, especially try the Chef's Special. The venue is Instagrammable, every corner is photo-worthy.">Burgerler inanılmaz, özellikle Chef's Special denemelisiniz. Mekan Instagramlık, her köşesi ayrı fotoğraflık.</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">ZD</div>
+            <div class="testimonial-info">
+              <span class="testimonial-name">Zeynep D.</span>
+              <span class="testimonial-role" data-tr="Google Yorumcu" data-en="Google Reviewer">Google Yorumcu</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★☆</div>
+          <p class="testimonial-text" data-tr="Ailece gittik, çocuklar da çok sevdi. Menü çeşitliliği harika, özellikle tatlılar muhteşem. Tekrar geleceğiz!" data-en="We went as a family, kids loved it too. Great menu variety, especially the desserts are amazing. Will come again!">Ailece gittik, çocuklar da çok sevdi. Menü çeşitliliği harika, özellikle tatlılar muhteşem. Tekrar geleceğiz!</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">EA</div>
+            <div class="testimonial-info">
+              <span class="testimonial-name">Emre A.</span>
+              <span class="testimonial-role" data-tr="Google Yorumcu" data-en="Google Reviewer">Google Yorumcu</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text" data-tr="Doğum günümü burada kutladık, ekip çok ilgiliydi. Sürpriz pasta bile hazırlamışlar. Harika bir deneyimdi!" data-en="We celebrated my birthday here, the team was very attentive. They even prepared a surprise cake. An amazing experience!">Doğum günümü burada kutladık, ekip çok ilgiliydi. Sürpriz pasta bile hazırlamışlar. Harika bir deneyimdi!</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">SÇ</div>
+            <div class="testimonial-info">
+              <span class="testimonial-name">Selin Ç.</span>
+              <span class="testimonial-role" data-tr="Google Yorumcu" data-en="Google Reviewer">Google Yorumcu</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gradient fades -->
+      <div class="marquee-fade marquee-fade-left"></div>
+      <div class="marquee-fade marquee-fade-right"></div>
+    </div>
+  </section>
+
+  <!-- ===== 6. GALLERY ===== -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <h2 class="section-title text-center reveal" data-tr="Galeri" data-en="Gallery">
+        <span class="gold-text" data-tr="Galeri" data-en="Gallery">Galeri</span>
+      </h2>
+      <p class="section-subtitle reveal" data-tr="Lezzet ve atmosferimizden kareler" data-en="Snapshots of our taste and atmosphere">Lezzet ve atmosferimizden kareler</p>
+      
+      <div class="gallery-grid stagger-container">
+        <div class="gallery-item stagger-item reveal">
+          <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80" alt="Gourmet Burger">
+          <div class="gallery-item-overlay">
+            <span data-tr="Özel Burger" data-en="Signature Burger">Özel Burger</span>
+          </div>
+        </div>
+        <div class="gallery-item stagger-item reveal">
+          <img src="images/ic-mekan.jpg" alt="Chef Edward's İç Mekan">
+          <div class="gallery-item-overlay">
+            <span data-tr="İç Mekan" data-en="Interior">İç Mekan</span>
+          </div>
+        </div>
+        <div class="gallery-item stagger-item reveal">
+          <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=800&q=80" alt="Signature Cocktails">
+          <div class="gallery-item-overlay">
+            <span data-tr="Özel İçecekler" data-en="Signature Drinks">Özel İçecekler</span>
+          </div>
+        </div>
+        <div class="gallery-item stagger-item reveal">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80" alt="BBQ Ribs">
+          <div class="gallery-item-overlay">
+            <span data-tr="BBQ Kaburga" data-en="BBQ Ribs">BBQ Kaburga</span>
+          </div>
+        </div>
+        <div class="gallery-item stagger-item reveal">
+          <img src="images/atmosfer.png" alt="Chef Edward's Atmosfer">
+          <div class="gallery-item-overlay">
+            <span data-tr="Atmosfer" data-en="Atmosphere">Atmosfer</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 7. INSTAGRAM ===== -->
+  <section class="instagram" id="instagram">
+    <div class="container reveal">
+      <div class="instagram-icon">📸</div>
+      <h2 class="section-title" data-tr="Bizi Takip Edin" data-en="Follow Us">Bizi <span class="gold-text" data-tr="Takip Edin" data-en="Follow Us">Takip Edin</span></h2>
+      <p data-tr="En son lezzetler, etkinlikler ve mekan görüntüleri için Instagram sayfamızı takip edin." data-en="Follow our Instagram for the latest dishes, events, and venue shots.">En son lezzetler, etkinlikler ve mekan görüntüleri için Instagram sayfamızı takip edin.</p>
+      <p><span class="insta-handle">@chefedwardscafe</span></p>
+      <br>
+      <a href="https://www.instagram.com/chefedwardscafe" target="_blank" class="btn btn-outline" data-tr="Instagram'a Git" data-en="Visit Instagram">Instagram'a Git</a>
+    </div>
+  </section>
+
+  <!-- ===== 8. LOCATION & CONTACT ===== -->
+  <section class="location" id="location">
+    <div class="container">
+      <div class="location-wrapper">
+        <div class="map-card-wrapper reveal-left" id="locationMap">
+          <div class="map-card" id="mapCard">
+            <!-- Grid pattern (collapsed view) -->
+            <div class="map-grid-pattern" id="mapGrid">
+              <svg width="100%" height="100%">
+                <defs>
+                  <pattern id="gridPattern" width="20" height="20" patternUnits="userSpaceOnUse">
+                    <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="0.5"/>
+                  </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#gridPattern)"/>
+              </svg>
+            </div>
+
+            <!-- Gradient overlay -->
+            <div class="map-gradient-overlay"></div>
+
+            <!-- Expanded map content -->
+            <div class="map-expanded-content" id="mapExpanded">
+              <div class="map-bg"></div>
+
+              <!-- SVG Roads -->
+              <svg class="map-roads" preserveAspectRatio="none">
+                <line x1="0%" y1="35%" x2="100%" y2="35%" class="road-main" />
+                <line x1="0%" y1="65%" x2="100%" y2="65%" class="road-main" />
+                <line x1="30%" y1="0%" x2="30%" y2="100%" class="road-secondary" />
+                <line x1="70%" y1="0%" x2="70%" y2="100%" class="road-secondary" />
+                <line x1="0%" y1="20%" x2="100%" y2="20%" class="road-minor" />
+                <line x1="0%" y1="50%" x2="100%" y2="50%" class="road-minor" />
+                <line x1="0%" y1="80%" x2="100%" y2="80%" class="road-minor" />
+                <line x1="15%" y1="0%" x2="15%" y2="100%" class="road-minor" />
+                <line x1="45%" y1="0%" x2="45%" y2="100%" class="road-minor" />
+                <line x1="55%" y1="0%" x2="55%" y2="100%" class="road-minor" />
+                <line x1="85%" y1="0%" x2="85%" y2="100%" class="road-minor" />
+              </svg>
+
+              <!-- Buildings -->
+              <div class="map-building" style="top:40%; left:10%; width:15%; height:20%;"></div>
+              <div class="map-building" style="top:15%; left:35%; width:12%; height:15%;"></div>
+              <div class="map-building" style="top:70%; left:75%; width:18%; height:18%;"></div>
+              <div class="map-building" style="top:20%; right:10%; width:10%; height:25%;"></div>
+              <div class="map-building" style="top:55%; left:5%; width:8%; height:12%;"></div>
+              <div class="map-building" style="top:8%; left:75%; width:14%; height:10%;"></div>
+
+              <!-- Location pin -->
+              <div class="map-pin">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" fill="#A82540"/>
+                  <circle cx="12" cy="9" r="2.5" fill="#0a0a0a"/>
+                </svg>
+              </div>
+
+              <!-- Bottom gradient -->
+              <div class="map-bottom-fade"></div>
+            </div>
+
+            <!-- Card content -->
+            <div class="map-card-content">
+              <!-- Top bar -->
+              <div class="map-card-top">
+                <div class="map-icon" id="mapIcon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/>
+                    <line x1="9" x2="9" y1="3" y2="18"/>
+                    <line x1="15" x2="15" y1="6" y2="21"/>
+                  </svg>
+                </div>
+                <div class="map-status">
+                  <div class="map-status-dot"></div>
+                  <span>LIVE</span>
+                </div>
+              </div>
+
+              <!-- Bottom bar -->
+              <div class="map-card-bottom">
+                <h3 class="map-location-name" data-tr="Trabzon, Türkiye" data-en="Trabzon, Turkey">Trabzon, Türkiye</h3>
+                <p class="map-coordinates" id="mapCoords">41.0027° N, 39.7168° E</p>
+                <div class="map-underline"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Click hint -->
+          <p class="map-click-hint" id="mapHint" data-tr="Genişletmek için tıkla" data-en="Click to expand">Genişletmek için tıkla</p>
+        </div>
+        
+        <div class="contact-info reveal-right">
+          <h2 class="section-title" data-tr="Bize Ulaşın" data-en="Contact Us">Bize <span class="gold-text" data-tr="Ulaşın" data-en="Contact Us">Ulaşın</span></h2>
+          
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div class="contact-details">
+              <h4 data-tr="Adres" data-en="Address">Adres</h4>
+              <p>Fatih, Devlet Sahil Yolu Cd. No:339<br>Trabzon / Turkey</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div class="contact-details">
+              <h4 data-tr="Telefon" data-en="Phone">Telefon</h4>
+              <a href="https://wa.me/904628884848" target="_blank">0462 888 48 48</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">🕐</div>
+            <div class="contact-details">
+              <h4 data-tr="Çalışma Saatleri" data-en="Opening Hours">Çalışma Saatleri</h4>
+              <p data-tr="Her Gün: 11:00 – 00:00" data-en="Every Day: 11:00 AM – 12:00 AM">Her Gün: 11:00 – 00:00</p>
+            </div>
+          </div>
+
+          <div class="contact-buttons">
+            <a href="https://www.google.com/maps/dir//Fatih,+Devlet+Sahil+Yolu+Cd.+No:339,+Trabzon" target="_blank" class="btn btn-primary" data-tr="📍 Yol Tarifi" data-en="📍 Get Directions">📍 Yol Tarifi</a>
+            <a href="https://wa.me/904628884848" target="_blank" class="btn btn-outline" data-tr="📞 Ara" data-en="📞 Call">📞 Ara</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 9. RESERVATION ===== -->
+  <section class="reservation" id="reservation">
+    <div class="container reveal">
+      <h2 class="section-title" data-tr="Yerini Ayırt" data-en="Reserve Your Table">Yerini <span class="gold-text" data-tr="Ayırt" data-en="Reserve">Ayırt</span></h2>
+      <p data-tr="Yoğun saatlerde yer bulmak zor olabilir. Hemen arayın, masanızı garantiye alın." data-en="It can be hard to find a spot during peak hours. Call now and secure your table.">Yoğun saatlerde yer bulmak zor olabilir. Hemen arayın, masanızı garantiye alın.</p>
+      <a href="https://wa.me/904628884848" target="_blank" class="btn btn-primary btn-large" data-tr="📞 Rezervasyon İçin Ara" data-en="📞 Call for Reservation">📞 Rezervasyon İçin Ara</a>
+    </div>
+  </section>
+
+  <!-- ===== 10. FOMO SECTION ===== -->
+  <section class="fomo" id="fomo">
+    <div class="container reveal">
+      <h3 data-tr="🔥 Akşam saatlerinde doluyor. Yerini garantiye al." data-en="🔥 We get busy in the evenings. Secure your spot.">🔥 Akşam saatlerinde doluyor. Yerini garantiye al.</h3>
+      <a href="https://wa.me/904628884848" target="_blank" class="btn" data-tr="Hemen Ara" data-en="Call Now">Hemen Ara</a>
+    </div>
+  </section>
+
+  <!-- ===== 11. FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="images/logo.png" alt="Chef Edward's Logo">
+            <div class="brand-text">CHEF <span>EDWARD'S</span></div>
+          </div>
+          <p class="footer-desc" data-tr="Trabzon'un en şık Amerikan restoranı. Premium lezzetler, unutulmaz atmosfer ve kaliteli hizmet bir arada." data-en="Trabzon's most stylish American restaurant. Premium flavors, unforgettable atmosphere, and quality service combined.">Trabzon'un en şık Amerikan restoranı. Premium lezzetler, unutulmaz atmosfer ve kaliteli hizmet bir arada.</p>
+        </div>
+        
+        <div>
+          <h4 data-tr="Hızlı Bağlantılar" data-en="Quick Links">Hızlı Bağlantılar</h4>
+          <div class="footer-links">
+            <a href="#experience" data-tr="Hakkımızda" data-en="About">Hakkımızda</a>
+            <a href="https://app.webdemenu.com/categories" target="_blank" data-tr="Menü" data-en="Menu">Menü</a>
+            <a href="#gallery" data-tr="Galeri" data-en="Gallery">Galeri</a>
+            <a href="https://wa.me/904628884848" target="_blank" data-tr="Rezervasyon" data-en="Reservation">Rezervasyon</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 data-tr="İletişim" data-en="Contact">İletişim</h4>
+          <div class="footer-links">
+            <a href="https://wa.me/904628884848" target="_blank">0462 888 48 48</a>
+            <a href="https://www.instagram.com/chefedwardscafe" target="_blank">Instagram</a>
+            <a href="https://www.google.com/maps/dir//Fatih,+Devlet+Sahil+Yolu+Cd.+No:339,+Trabzon" target="_blank" data-tr="Yol Tarifi" data-en="Directions">Yol Tarifi</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 data-tr="Adres" data-en="Address">Adres</h4>
+          <div class="footer-links">
+            <p style="color: var(--color-gray); font-size: 0.9rem; line-height: 1.7;">
+              Fatih, Devlet Sahil Yolu Cd.<br>
+              No:339, Trabzon / Turkey
+            </p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>© 2025 Chef Edward's. <span data-tr="Tüm hakları saklıdır." data-en="All rights reserved.">Tüm hakları saklıdır.</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
