@@ -57,9 +57,11 @@
   </nav>
 
   <!-- ===== 1. HERO SECTION ===== -->
-  <section class="hero" id="hero">
-    <div class="hero-bg"></div>
-    <div class="hero-overlay"></div>
+  <section class="hero sequence-container" id="hero">
+    <div class="sticky-canvas-wrapper">
+      <canvas id="hero-canvas"></canvas>
+      <div class="hero-overlay"></div>
+    </div>
     
     <div class="hero-content">
       <div class="hero-badge" data-tr="★ Trabzon'un Favorisi" data-en="★ Trabzon's Favorite">★ Trabzon'un Favorisi</div>
@@ -76,12 +78,15 @@
         <a href="https://wa.me/904628884848" target="_blank" class="btn btn-outline" data-tr="Rezervasyon Yap" data-en="Book a Table">Rezervasyon Yap</a>
         <a href="https://www.google.com/maps/dir//Fatih,+Devlet+Sahil+Yolu+Cd.+No:339,+Trabzon" target="_blank" class="btn btn-outline" data-tr="Yol Tarifi" data-en="Get Directions">Yol Tarifi</a>
       </div>
+      
+      <div class="scroll-indicator">
+        <div class="mouse"></div>
+        <span data-tr="Aşağı Kaydır" data-en="Scroll Down">Aşağı Kaydır</span>
+      </div>
     </div>
 
-    <div class="scroll-indicator">
-      <div class="mouse"></div>
-      <span data-tr="Aşağı Kaydır" data-en="Scroll Down">Aşağı Kaydır</span>
-    </div>
+    <!-- Scroll Zone for the Apple Animation Effect to map correctly without breaking the hero -->
+    <div class="scroll-zone"></div>
   </section>
 
   <!-- ===== 2. TRUST SECTION ===== -->

@@ -282,3 +282,138 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
 });
+
+// CANVAS ANIMATION INJECTION
+document.addEventListener("DOMContentLoaded", () => {
+  const TOTAL_FRAMES = 224;
+  const INITIAL_PRELOAD_COUNT = 30;
+  const IS_MOBILE = window.innerWidth <= 768;
+  const frameStep = IS_MOBILE ? 2 : 1;
+  const targetFPS = 24;
+  const frameInterval = 1000 / targetFPS;
+
+  let framePaths = [];
+  for (let i = 1; i <= TOTAL_FRAMES; i += frameStep) {
+    const padded = i.toString().padStart(3, "0");
+    framePaths.push(`frames/ezgif-frame-${padded}.jpg`);
+  }
+
+  const loadedImages = [];
+  let isAutoplaying = false;
+  let autoplayFrameIndex = 0;
+  let lastDrawTime = 0;
+  let reqAnimFrameId = null;
+
+  const canvas = document.getElementById("hero-canvas");
+  if(!canvas) return;
+  const ctx = canvas.getContext("2d");
+  const scrollZone = document.querySelector(".scroll-zone");
+  const heroContent = document.querySelector(".hero-content");
+
+  function resizeCanvas() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+    const currentIndex = isAutoplaying ? autoplayFrameIndex : getCurrentScrollFrameIndex();
+    drawFrame(currentIndex);
+  }
+  window.addEventListener("resize", resizeCanvas);
+  resizeCanvas();
+
+  function drawFrame(index) {
+    if (!loadedImages[index] || !loadedImages[index].complete) return;
+    const img = loadedImages[index];
+    const canvasRatio = canvas.width / canvas.height;
+    const imgRatio = img.width / img.height;
+    let drawWidth, drawHeight, offsetX, offsetY;
+
+    if (canvasRatio > imgRatio) {
+      drawWidth = canvas.width;
+      drawHeight = canvas.width / imgRatio;
+      offsetX = 0;
+      offsetY = (canvas.height - drawHeight) / 2;
+    } else {
+      drawHeight = canvas.height;
+      drawWidth = canvas.height * imgRatio;
+      offsetY = 0;
+      offsetX = (canvas.width - drawWidth) / 2;
+    }
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    ctx.drawImage(img, offsetX, offsetY, drawWidth, drawHeight);
+  }
+
+  function startPreload() {
+    let imagesToLoadForInitial = Math.min(INITIAL_PRELOAD_COUNT, framePaths.length);
+    let loadedInitialCount = 0;
+    for (let i = 0; i < imagesToLoadForInitial; i++) {
+      const img = new Image();
+      img.src = framePaths[i];
+      img.onload = () => {
+        loadedImages[i] = img;
+        loadedInitialCount++;
+        if (loadedInitialCount === imagesToLoadForInitial) finishInitialLoad();
+      };
+      img.onerror = () => { loadedImages[i] = null; loadedInitialCount++; if (loadedInitialCount === imagesToLoadForInitial) finishInitialLoad(); }
+    }
+  }
+
+  function finishInitialLoad() {
+    isAutoplaying = true;
+    lastDrawTime = performance.now();
+    reqAnimFrameId = requestAnimationFrame(autoplayLoop);
+    loadRemainingFrames();
+  }
+
+  function loadRemainingFrames() {
+    let imagesToLoadForInitial = Math.min(INITIAL_PRELOAD_COUNT, framePaths.length);
+    for (let i = imagesToLoadForInitial; i < framePaths.length; i++) {
+      const img = new Image();
+      img.src = framePaths[i];
+      img.onload = () => { loadedImages[i] = img; };
+      img.onerror = () => { loadedImages[i] = null; };
+    }
+  }
+
+  function autoplayLoop(timestamp) {
+    if (!isAutoplaying) return;
+    const elapsed = timestamp - lastDrawTime;
+    if (elapsed > frameInterval) {
+      autoplayFrameIndex = (autoplayFrameIndex + 1) % loadedImages.length;
+      drawFrame(autoplayFrameIndex);
+      lastDrawTime = timestamp - (elapsed % frameInterval);
+    }
+    reqAnimFrameId = requestAnimationFrame(autoplayLoop);
+  }
+
+  function getCurrentScrollFrameIndex() {
+    if (!scrollZone) return 0;
+    const heroHeight = heroContent ? heroContent.offsetHeight : window.innerHeight;
+    const startScroll = window.scrollY;
+    const maxScroll = scrollZone.offsetHeight;
+    let progress = startScroll / maxScroll;
+    progress = Math.max(0, Math.min(1, progress));
+    return Math.round(progress * (loadedImages.length - 1));
+  }
+
+  window.addEventListener("scroll", () => {
+    const heroHeight = heroContent ? heroContent.offsetHeight : window.innerHeight;
+    if (window.scrollY > 10) {
+      if (isAutoplaying) {
+        isAutoplaying = false;
+        cancelAnimationFrame(reqAnimFrameId);
+      }
+      if (window.scrollY <= heroHeight + scrollZone.offsetHeight) {
+        const targetIndex = getCurrentScrollFrameIndex();
+        drawFrame(targetIndex);
+      }
+    } else {
+      if (!isAutoplaying && loadedImages[autoplayFrameIndex]) {
+        isAutoplaying = true;
+        lastDrawTime = performance.now();
+        reqAnimFrameId = requestAnimationFrame(autoplayLoop);
+      }
+    }
+  });
+
+  startPreload();
+});
+
